@@ -1,0 +1,25 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Forest
+# description: Paths for forest cell crops
+
+# Generated crops
+./cell_forest_1.jpg : Crop of forest cell [#extracted]
+./cell_forest_10.jpg : Crop of forest cell [#extracted]
+./cell_forest_11.jpg : Crop of forest cell [#extracted]
+./cell_forest_12.jpg : Crop of forest cell [#extracted]
+./cell_forest_13.jpg : Crop of forest cell [#extracted]
+./cell_forest_14.jpg : Crop of forest cell [#extracted]
+./cell_forest_15.jpg : Crop of forest cell [#extracted]
+./cell_forest_16.jpg : Crop of forest cell [#extracted]
+./cell_forest_2.jpg : Crop of forest cell [#extracted]
+./cell_forest_3.jpg : Crop of forest cell [#extracted]
+./cell_forest_4.jpg : Crop of forest cell [#extracted]
+./cell_forest_5.jpg : Crop of forest cell [#extracted]
+./cell_forest_6.jpg : Crop of forest cell [#extracted]
+./cell_forest_7.jpg : Crop of forest cell [#extracted]
+./cell_forest_8.jpg : Crop of forest cell [#extracted]
+./cell_forest_9.jpg : Crop of forest cell [#extracted]
+./paths.txt : Crop of forest cell [#extracted]
+./README.md : Crop of forest cell [#extracted]

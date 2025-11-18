@@ -1,0 +1,30 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Wheat
+# description: Paths for wheat cell crops
+
+# Generated crops
+./cell_wheat_1.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_10.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_11.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_12.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_13.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_14.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_15.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_16.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_17.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_18.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_19.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_2.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_20.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_21.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_3.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_4.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_5.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_6.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_7.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_8.jpg : Crop of wheat cell [#extracted]
+./cell_wheat_9.jpg : Crop of wheat cell [#extracted]
+./paths.txt : Crop of wheat cell [#extracted]
+./README.md : Crop of wheat cell [#extracted]

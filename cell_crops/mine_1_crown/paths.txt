@@ -1,0 +1,9 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Mine-1-Crown
+# description: Paths for mine-1-crown cell crops
+
+# Generated crops
+./cell_mine 1 crown_1.jpg : Crop of mine-1-crown cell [#extracted]
+./paths.txt : Crop of mine-1-crown cell [#extracted]

@@ -1,0 +1,26 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Wheat
+# description: Paths for wheat cell crops
+
+# Generated crops
+./forest : Crop of wheat cell [#extracted]
+./forest-1-crown : Crop of wheat cell [#extracted]
+./grass : Crop of wheat cell [#extracted]
+./grass-1-crown : Crop of wheat cell [#extracted]
+./grass-2-crown : Crop of wheat cell [#extracted]
+./home : Crop of wheat cell [#extracted]
+./lake : Crop of wheat cell [#extracted]
+./lake-1-crown : Crop of wheat cell [#extracted]
+./mine : Crop of wheat cell [#extracted]
+./mine-1-crown : Crop of wheat cell [#extracted]
+./mine-2-crown : Crop of wheat cell [#extracted]
+./mine-3-crown : Crop of wheat cell [#extracted]
+./swamp : Crop of wheat cell [#extracted]
+./swamp-1-crown : Crop of wheat cell [#extracted]
+./swamp-2-crown : Crop of wheat cell [#extracted]
+./wheat : Crop of wheat cell [#extracted]
+./detection_result.jpg : Crop of wheat cell [#extracted]
+./paths.txt : Crop of wheat cell [#extracted]
+./README.md : Crop of wheat cell [#extracted]

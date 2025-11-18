@@ -1,0 +1,9 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Mine
+# description: Paths for mine cell crops
+
+# Generated crops
+./cell_mine_1.jpg : Crop of mine cell [#extracted]
+./paths.txt : Crop of mine cell [#extracted]

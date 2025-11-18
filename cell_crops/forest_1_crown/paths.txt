@@ -1,0 +1,15 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Forest-1-Crown
+# description: Paths for forest-1-crown cell crops
+
+# Generated crops
+./cell_forest1crown_1.jpg : Crop of forest-1-crown cell [#extracted]
+./cell_forest1crown_2.jpg : Crop of forest-1-crown cell [#extracted]
+./cell_forest1crown_3.jpg : Crop of forest-1-crown cell [#extracted]
+./cell_forest1crown_4.jpg : Crop of forest-1-crown cell [#extracted]
+./cell_forest1crown_5.jpg : Crop of forest-1-crown cell [#extracted]
+./cell_forest1crown_6.jpg : Crop of forest-1-crown cell [#extracted]
+./paths.txt : Crop of forest-1-crown cell [#extracted]
+./README.md : Crop of forest-1-crown cell [#extracted]

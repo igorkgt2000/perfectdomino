@@ -1,0 +1,14 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Swamp
+# description: Paths for swamp cell crops
+
+# Generated crops
+./cell_swamp_1.jpg : Crop of swamp cell [#extracted]
+./cell_swamp_2.jpg : Crop of swamp cell [#extracted]
+./cell_swamp_3.jpg : Crop of swamp cell [#extracted]
+./cell_swamp_4.jpg : Crop of swamp cell [#extracted]
+./cell_swamp_5.jpg : Crop of swamp cell [#extracted]
+./cell_swamp_6.jpg : Crop of swamp cell [#extracted]
+./paths.txt : Crop of swamp cell [#extracted]

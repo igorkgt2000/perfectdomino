@@ -1,0 +1,10 @@
+﻿# PATHS.TXT
+# version: 1.0
+# last-updated: 2025-04-21
+# project: YOLO Cell Crops - Swamp-2-Crown
+# description: Paths for swamp-2-crown cell crops
+
+# Generated crops
+./cell_swamp2crown_1.jpg : Crop of swamp-2-crown cell [#extracted]
+./cell_swamp2crown_2.jpg : Crop of swamp-2-crown cell [#extracted]
+./paths.txt : Crop of swamp-2-crown cell [#extracted]
